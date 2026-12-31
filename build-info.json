@@ -1,0 +1,11 @@
+{
+  "desktopVersion": "2.10.1",
+  "webVersion": "2026.12.30-1",
+  "assetRevision": "20261230-chat-1",
+  "createdAt": "2026-12-30T23:55:56Z",
+  "source": "Chat History, Calls and Media",
+  "nativeBridge": 1,
+  "mobileRevision": 2026123001,
+  "nativeBinaryChanged": false,
+  "nativeSourceChanged": false
+}
